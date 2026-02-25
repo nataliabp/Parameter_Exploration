@@ -1,0 +1,41 @@
+# --- Sistema y Editores ---
+.DS_Store
+Icon?
+.vscode/
+.pyenv/
+.idea/
+
+# --- Python & Jupyter ---
+__pycache__/
+# *.py[cod]
+# *$py.class
+# .ipynb_checkpoints
+# Descomenta la siguiente línea si no quieres subir los resultados de las celdas
+# *.ipynb
+
+# --- Datos y Multimedia (Binarios) ---
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.zip
+*.tar.gz
+
+# --- Archivos de simulación y salida ---
+# Ignora archivos de texto de resultados si son muy grandes
+*.txt
+# *.csv
+*.parquet
+# Pero mantén los archivos de código fuente
+!requirements.txt
+
+# --- Compilación (C/C++) ---
+
+*.o
+*.obj
+*.out
+# Si usas scripts de ejecución, podrías querer subirlos, 
+# pero si son temporales, añádelos aquí:
+# explicit_exe.sh
+DATA/*

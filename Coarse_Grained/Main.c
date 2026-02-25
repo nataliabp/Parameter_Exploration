@@ -321,10 +321,13 @@ int main(int argc, char **argv)
         if (i > 10)
         {
             density_population_1[i] = 20.09;
+            density_population_2[i] = 0.0;
         }
         else
         {
             density_population_1[i] = 0.0;
+            density_population_2[i] = 20.09;
+
         }
     };
     } else{
@@ -336,10 +339,14 @@ for (i = 0; i < n_xslots; i++)
         if (i <10)
         {
             density_population_1[i] = 20.09;
+            density_population_2[i] = 0.0;
+
         }
         else
         {
             density_population_1[i] = 0.0;
+            density_population_2[i] = 0.0;
+
         }
     };
 
@@ -372,31 +379,7 @@ for (i = 0; i < n_xslots; i++)
     strcat(label_tumour, "/Out"); // Final label for oxygen folder
     strcpy(output_path_tumour, label_tumour);
     // Adimensionalizing the oxygen:
-    if (simulation.number_of_populations ==2)
-    {
-       
-   
-    
-    for (i = 0; i < n_xslots; i++)
-    {
-        // pop2_SI[i] = density_population_2[i] / 1.0;
-         if (i < 10)
-        {
-            density_population_2[i] = 20.09;
-        }
-        else
-        {
-            density_population_2[i] = 0.0;
-        }
-    }; }
-    else{
 
-
-        density_population_2[i] = 0.0;
-
-
-
-    }
     Print_Vector(OUTPUT_DATA, output_path_tumour, output_iter, n_xslots, density_population_2);
 
     // computing and printing total number of cells
